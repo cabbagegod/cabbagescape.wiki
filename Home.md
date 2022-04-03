@@ -1,1 +1,1 @@
-Welcome to the cabbagescape wiki!
+Welcome to the CabbageScape wiki!
