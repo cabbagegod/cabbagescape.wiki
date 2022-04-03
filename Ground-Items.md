@@ -1,7 +1,7 @@
 Ground items are a useful tool that will highlight dropped items on the ground that you have selected. Currently it can be accessed through the /grounditems command. You can also optionally play a sound when an item from your list is detected on the ground.
 
 
-## Commands:
+## Commands
 
 `/grounditems add [item name]`
 
